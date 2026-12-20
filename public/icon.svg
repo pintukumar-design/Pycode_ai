@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e40af" />
+      <stop offset="52%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="shine" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect width="512" height="512" rx="112" fill="url(#shine)" />
+  <!-- Geometric P + Code Chevron mark -->
+  <path d="M168 374V142h104c47 0 80 30 80 76s-33 76-80 76h-48v80h-56zm56-132h44c18 0 30-10 30-24s-12-24-30-24h-44v48z" fill="#ffffff" />
+  <path d="M312 318l44 28-44 28" stroke="#c4b5fd" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,169 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    color-scheme: light;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  html {
+    font-family: var(--font-body);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Brand gradient accents */
+.pycode-gradient {
+  background: linear-gradient(135deg, #2563eb 0%, #4f46e5 52%, #7c3aed 100%);
+}
+
+.pycode-gradient-text {
+  background: linear-gradient(135deg, #3b82f6 0%, #6366f1 50%, #a78bfa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Safe area helpers for Android/iOS PWA */
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 0.25rem);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Clean custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Crisp typography for rendered AI markdown */
+.pycode-prose {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+
+.pycode-prose > *:first-child {
+  margin-top: 0;
+}
+
+.pycode-prose > *:last-child {
+  margin-bottom: 0;
+}
+
+.pycode-prose p {
+  margin: 0.65rem 0;
+}
+
+.pycode-prose h1,
+.pycode-prose h2,
+.pycode-prose h3,
+.pycode-prose h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.pycode-prose h1 { font-size: 1.35rem; }
+.pycode-prose h2 { font-size: 1.15rem; }
+.pycode-prose h3 { font-size: 1.02rem; }
+
+.pycode-prose ul,
+.pycode-prose ol {
+  margin: 0.6rem 0;
+  padding-left: 1.35rem;
+}
+
+.pycode-prose ul { list-style-type: disc; }
+.pycode-prose ol { list-style-type: decimal; }
+.pycode-prose li { margin: 0.25rem 0; }
+
+.pycode-prose blockquote {
+  margin: 0.75rem 0;
+  padding: 0.65rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  background: rgba(99, 102, 241, 0.06);
+}
+
+.pycode-prose table {
+  width: 100%;
+  margin: 0.85rem 0;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.pycode-prose th,
+.pycode-prose td {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  text-align: left;
+}
+
+.pycode-prose th {
+  font-weight: 600;
+  background: rgba(99, 102, 241, 0.08);
+}
+
+.pycode-prose a {
+  color: #4f46e5;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.dark .pycode-prose a {
+  color: #818cf8;
+}
+
+.pycode-prose hr {
+  margin: 1rem 0;
+  border-color: rgba(148, 163, 184, 0.2);
+}

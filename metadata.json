@@ -1,0 +1,6 @@
+{
+  "name": "PYCODE AI",
+  "description": "Your Personal AI Assistant by Pycode AI Solutions. Android-first installable PWA featuring streaming Gemini AI chat, writing, coding, study tutoring, PDF summarization, translation, voice tools, career & business assistants, and an admin-ready Firebase architecture.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,53 @@
+{
+  "packageId": "in.co.pycodeaisolutions.pycodeai",
+  "host": "ais-pre-x2dfmcpaqieujeyuja45qo-801921680928.asia-southeast1.run.app",
+  "name": "PYCODE AI",
+  "launcherName": "PYCODE AI",
+  "display": "standalone",
+  "themeColor": "#0b0f1c",
+  "themeColorDark": "#0b0f1c",
+  "navigationColor": "#090d18",
+  "navigationColorDark": "#090d18",
+  "navigationDividerColor": "#090d18",
+  "navigationDividerColorDark": "#090d18",
+  "backgroundColor": "#090d18",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://ais-pre-x2dfmcpaqieujeyuja45qo-801921680928.asia-southeast1.run.app/pwa-512x512.png",
+  "maskableIconUrl": "https://ais-pre-x2dfmcpaqieujeyuja45qo-801921680928.asia-southeast1.run.app/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "pycodeai"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "New AI Chat",
+      "shortName": "Chat",
+      "url": "https://ais-pre-x2dfmcpaqieujeyuja45qo-801921680928.asia-southeast1.run.app/?tab=chat",
+      "chosenIconUrl": "https://ais-pre-x2dfmcpaqieujeyuja45qo-801921680928.asia-southeast1.run.app/pwa-192x192.png"
+    },
+    {
+      "name": "AI Tools Hub",
+      "shortName": "Tools",
+      "url": "https://ais-pre-x2dfmcpaqieujeyuja45qo-801921680928.asia-southeast1.run.app/?tab=tools",
+      "chosenIconUrl": "https://ais-pre-x2dfmcpaqieujeyuja45qo-801921680928.asia-southeast1.run.app/pwa-192x192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://ais-pre-x2dfmcpaqieujeyuja45qo-801921680928.asia-southeast1.run.app/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://ais-pre-x2dfmcpaqieujeyuja45qo-801921680928.asia-southeast1.run.app/",
+  "minSdkVersion": 21,
+  "orientation": "portrait-primary",
+  "fingerprints": []
+}
